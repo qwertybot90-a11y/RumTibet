@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Авторские походы и путешествия по самым красивым местам планеты с командой РумТибет.">
+  <title>РумТибет — путешествия, которые остаются с тобой</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#home" aria-label="РумТибет — на главную">
+        <img class="brand-mark" src="assets/original/rumtibet-logo.png" alt="">
+      </a>
+      <nav class="main-nav" aria-label="Основная навигация">
+        <a href="#home">Главная</a>
+        <a href="#about">Про гида</a>
+        <a href="#programs">Программа тура</a>
+        <a href="#destinations">Стоимость</a>
+        <a href="#blog">Блог</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      
+      <a class="button button-outline header-button" href="#subscribe">Консультация</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-shade"></div>
+      <div class="container hero-content">
+        <h1>Насладись прогулкой в горах<br>с командой единомышленников</h1>
+        <form class="tour-search" action="#" method="get">
+          <label class="search-field">
+            <span>Локация для тура</span>
+            <select name="location">
+              <option value="" selected disabled>Выберите страну</option>
+              <option>Гималаи, Непал</option>
+              <option>Алтай, Россия</option>
+              <option>Тибет, Китай</option>
+              <option>Доломитовые Альпы</option>
+            </select>
+            <small>Выберите из списка</small>
+          </label>
+          <label class="search-field">
+            <span>Дата похода</span>
+            <input type="date" name="date">
+            <small>Укажите диапазон</small>
+          </label>
+          <label class="search-field">
+            <span>Участники</span>
+            <select name="people">
+              <option value="" selected disabled>Минимум 4 человека</option>
+              <option>4 человека</option>
+              <option>5 человек</option>
+              <option>6 человек</option>
+              <option>7 и более</option>
+            </select>
+            <small>Минимум 4 человека</small>
+          </label>
+          <button class="button button-light search-button" type="submit">Найти программу</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="about section" id="about">
+      <div class="container about-grid">
+        <div class="about-visual">
+          <img class="about-photo about-photo-back" src="assets/original/about-1.png" alt="Снежная вершина в Гималаях">
+          <img class="about-photo about-photo-front" src="assets/original/about-2.jpg" alt="Домик в зелёной горной долине">
+          <div class="play-button" aria-label="Воспроизвести видео">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 10 6-10 6V6Z" fill="currentColor"/></svg>
+          </div>
+        </div>
+        <div class="about-copy">
+          <p class="eyebrow">О нашем походе</p>
+          <h2>Исследуйте все горные массивы мира вместе с нами</h2>
+          <p>Его корни уходят в один фрагмент классической латыни 45 года н.э., то есть более двух тысячелетий назад. Ричард МакКлинток, профессор латыни из колледжа Хэмпден-Сидней, штат Вирджиния, взял одно из самых странных слов в Lorem Ipsum, «consectetur» и занялся его поисками в классической латинской литературе.</p>
+          <a class="button button-primary" href="#programs">Программа тура</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="programs section" id="programs">
+      <div class="container programs-grid">
+        <div class="program-copy">
+          <p class="eyebrow">Наше предложение</p>
+          <h2>Лучшие программы для тебя</h2>
+          <p class="section-intro">Его корни уходят в один фрагмент классической латыни 45 года н.э., то есть более двух тысячелетий назад. Ричард МакКлинток, профессор латыни из колледжа Хэмпден-Сидней.</p>
+          <ul class="benefits-list">
+            <li>
+              <span class="benefit-icon benefit-guide">
+                <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="12" cy="11" r="4"/><circle cx="22" cy="13" r="3"/><path d="M4 27c.5-5 3.2-8 8-8s7.5 3 8 8m-1-6c4.5-.3 7 1.8 8 6"/></svg>
+              </span>
+              <span><strong>Опытный гид</strong><small>Для современного мира базовый вектор развития предполагает независимые способы реализации соответствующих условий активизации.</small></span>
+            </li>
+            <li>
+              <span class="benefit-icon benefit-safety">
+                <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 4 26 8v7c0 6-4.2 10.7-10 13-5.8-2.3-10-7-10-13V8l10-4Z"/><path d="m11 16 3 3 7-7"/></svg>
+              </span>
+              <span><strong>Безопасный поход</strong><small>Для современного мира базовый вектор развития предполагает независимые способы реализации соответствующих условий активизации.</small></span>
+            </li>
+            <li>
+              <span class="benefit-icon benefit-price">
+                <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M7 5h14l6 6v16H7V5Z"/><path d="M21 5v7h6M16 16v8m3-6c0-1.2-1.2-2-3-2s-3 .8-3 2 1.2 2 3 2 3 .8 3 2-1.2 2-3 2-3-.8-3-2"/></svg>
+              </span>
+              <span><strong>Лояльные цены</strong><small>Для современного мира базовый вектор развития предполагает независимые способы реализации соответствующих условий активизации.</small></span>
+            </li>
+          </ul>
+          <a class="button button-primary" href="#destinations">Стоимость программ</a>
+        </div>
+        <div class="program-photo-grid" aria-label="Пейзажи наших маршрутов">
+          <img src="assets/original/program-1.jpg" alt="Пейзаж горного маршрута">
+          <img src="assets/original/program-2.jpg" alt="Путешественник в высокогорье">
+          <img src="assets/original/program-3.jpg" alt="Покрытая снегом горная вершина">
+          <img src="assets/original/program-4.jpg" alt="Красная долина среди гор">
+        </div>
+      </div>
+    </section>
+
+    <section class="destinations section" id="destinations">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">По версии отдыхающих</p>
+          <h2>Популярные направления</h2>
+        </div>
+        <div class="destination-grid">
+          <article class="destination-card">
+            <div class="destination-image">
+              <img src="assets/original/destination-1.jpg" alt="Горное озеро в Непале">
+              <span class="rating"><span aria-hidden="true">★</span> 4.9</span>
+              <div class="destination-info">
+                <div><h3>Озеро возле гор</h3><p>Романтическое приключение</p></div>
+                <strong class="price">480 $</strong>
+              </div>
+            </div>
+          </article>
+          <article class="destination-card">
+            <div class="destination-image">
+              <img src="assets/original/destination-2.jpg" alt="Звёздное небо над горами">
+              <span class="rating"><span aria-hidden="true">★</span> 4.5</span>
+              <div class="destination-info">
+                <div><h3>Ночь в горах</h3><p>В компании друзей</p></div>
+                <strong class="price">500 $</strong>
+              </div>
+            </div>
+          </article>
+          <article class="destination-card">
+            <div class="destination-image">
+              <img src="assets/original/destination-3.jpg" alt="Путешественник встречает закат в горах">
+              <span class="rating"><span aria-hidden="true">★</span> 5.0</span>
+              <div class="destination-info">
+                <div><h3>Йога в горах</h3><p>Для тех, кто заботится о себе</p></div>
+                <strong class="price">230 $</strong>
+              </div>
+            </div>
+          </article>
+        </div>
+        <div class="center-action"><a class="button button-primary" href="#subscribe">Рейтинг направлений</a></div>
+      </div>
+    </section>
+
+    <section class="blog section" id="blog">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Делимся впечатлениями</p>
+          <h2>Блог о путешествиях</h2>
+        </div>
+        <div class="blog-grid">
+          <article class="blog-card">
+            <a class="blog-image" href="#subscribe"><img src="assets/original/blog-1.jpg" alt="Яркие дома на скалистом побережье"></a>
+            <div class="blog-content">
+              <h3><a href="#subscribe">Красивая Италия, какая она в реальности?</a></h3>
+              <p>Для современного мира базовый вектор развития предполагает независимые способы реализации соответствующих условий активизации.</p>
+              <div class="blog-meta"><time datetime="2023-04-01">01/04/2023</time><a href="#subscribe">читать статью</a></div>
+            </div>
+          </article>
+          <article class="blog-card">
+            <a class="blog-image" href="#subscribe"><img src="assets/original/blog-2.png" alt="Вид из самолёта на облака"></a>
+            <div class="blog-content">
+              <h3><a href="#subscribe">Долой сомнения! Весь мир открыт для вас!</a></h3>
+              <p>Для современного мира базовый вектор развития предполагает независимые способы реализации соответствующих условий активизации.</p>
+              <div class="blog-meta"><time datetime="2023-04-01">01/04/2023</time><a href="#subscribe">читать статью</a></div>
+            </div>
+          </article>
+          <article class="blog-card">
+            <a class="blog-image" href="#subscribe"><img src="assets/original/blog-3.png" alt="Путешественник на узкой городской улице"></a>
+            <div class="blog-content">
+              <h3><a href="#subscribe">Как подготовиться к путешествию в одиночку?</a></h3>
+              <p>Для современного мира базовый вектор развития предполагает независимые способы реализации соответствующих условий активизации.</p>
+              <div class="blog-meta"><time datetime="2023-04-01">01/04/2023</time><a href="#subscribe">читать статью</a></div>
+            </div>
+          </article>
+          <article class="blog-card">
+            <a class="blog-image" href="#subscribe"><img src="assets/original/blog-4.png" alt="Тадж-Махал и отражение в воде"></a>
+            <div class="blog-content">
+              <h3><a href="#subscribe">Индия ... летим?</a></h3>
+              <p>Для современного мира базовый вектор развития предполагает независимые способы реализации соответствующих условий активизации.</p>
+              <div class="blog-meta"><time datetime="2023-04-01">01/04/2023</time><a href="#subscribe">читать статью</a></div>
+            </div>
+          </article>
+        </div>
+        <div class="center-action"><a class="button button-primary" href="#gallery">Другие материалы</a></div>
+      </div>
+    </section>
+
+    <section class="gallery section" id="gallery">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Фото-отчет</p>
+          <h2>Делимся впечатлениями</h2>
+        </div>
+        <div class="gallery-grid">
+          <img class="gallery-wide" src="assets/original/gallery-1.jpg" alt="Путешественники и воздушные шары на рассвете">
+          <img src="assets/original/gallery-2.jpg" alt="Фотокамера и карта путешествия">
+          <img src="assets/original/gallery-3.jpg" alt="Парусная лодка у берега">
+          <img src="assets/original/gallery-4.png" alt="Лодки у бирюзового острова">
+          <img class="gallery-wide" src="assets/original/gallery-5.jpg" alt="Путешествие по каньону">
+          <img src="assets/original/gallery-6.jpg" alt="Блокнот и вещи путешественника">
+        </div>
+        <div class="center-action">        <a class="button button-primary" href="#subscribe">Наш pinterest</a></div>
+      </div>
+    </section>
+
+    <section class="subscribe" id="subscribe">
+      <div class="container subscribe-card">
+        <div class="subscribe-copy">
+          <p class="eyebrow">Актуально</p>
+          <h2>Получайте полезные рассылки о путешествиях</h2>
+        </div>
+        <form class="subscribe-form" action="#" method="post">
+          <label for="email">Введите e-mail адрес</label>
+          <div class="subscribe-controls">
+            <input id="email" name="email" type="email" placeholder="name@domain.com" required>
+            <button class="button button-primary" type="submit">Подписаться на новости</button>
+          </div>
+          <small>Подписываясь на новости, вы автоматически соглашаетесь с условиями обработки персональных данных и правилами рекламных рассылок.</small>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contacts">
+    <div class="container footer-main">
+      <div class="footer-about">
+        <h2>Компания «РумТибет»</h2>
+        <p>Его корни уходят в один фрагмент классической латыни 45 года н.э., то есть более двух тысячелетий назад. Ричард МакКлинток, профессор латыни из колледжа Хэмпден-Сидней.</p>
+        <a class="footer-email" href="mailto:info@domain.com">info@domain.com</a>
+        <a class="footer-phone" href="tel:+71234567890">+7 (123) 456-78-90</a>
+        <div class="social-links" aria-label="Социальные сети">
+          <a href="#contacts" aria-label="Telegram">тг</a>
+          <a href="#contacts" aria-label="ВКонтакте">вк</a>
+          <a href="#contacts" aria-label="Pinterest">p</a>
+          <a href="#contacts" aria-label="Skype">s</a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <h2>Наши услуги</h2>
+        <a href="#destinations">Прогулки в горы летом</a>
+        <a href="#destinations">Зимние походы в горы</a>
+        <a href="#destinations">Посещение храмов и святых мест</a>
+        <a href="#destinations">Экстремальные виды туризма</a>
+        <a href="#destinations">Походы в джунглях Амазонии</a>
+      </div>
+      <div class="footer-links">
+        <h2>Важно для путешествий</h2>
+        <a href="#about">Как собрать в долгий поход?</a>
+        <a href="#about">Жизненно важные предметы для похода</a>
+        <a href="#about">Медицинская страховка, гарантия безопасности</a>
+        <a href="#about">Если вы врач — заполните анкету</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <span>ИП Константинопольский К.К., 2023</span>
+        <a href="#contacts">Политика обработки персональных данных</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
